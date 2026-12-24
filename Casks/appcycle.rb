@@ -1,6 +1,6 @@
 cask "appcycle" do
-  version "0.1.7"
-  sha256 "a0a25d937d0278547a5f00052c39d8f1986c057957e08d54d18f14a1e82f7dce"
+  version "0.1.8"
+  sha256 "bcb248db6a25bfb825520e10cf86d84923d46881f537243ca4c786a2f2f46103"
 
   url "https://github.com/Jiabinone/AppCycle/releases/download/v#{version}/AppCycle-#{version}-arm64-macos.zip"
   name "AppCycle"
